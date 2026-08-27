@@ -1,0 +1,27 @@
+{
+    "students": [
+        {
+            "id": 1,
+            "name": "john doe",
+            "age": 22,
+            "course": "frontend",
+            "image": "/src/assets/MOM.jpg"
+        },
+        {
+          "id": 2,
+          "name": "jame smith",
+          "age": 24,
+          "course": "backend",
+          "image": "/src/assets/MOM.jpg"
+        },
+        {
+          "id": 3,
+          "name": "john wick",
+          "age": 35,
+          "course": "cybersecurity",
+          "image": "/src/assets/MOM.jpg"
+        }
+    ]
+        
+    
+}

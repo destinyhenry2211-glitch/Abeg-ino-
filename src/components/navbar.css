@@ -1,0 +1,80 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.navbar{
+    position: static ;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100px;
+    background: linear-gradient(to right, black,brown,black);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid gray;
+    z-index: 1000;
+}
+.nav-container{
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 24px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.logo{
+    color: aliceblue;
+    font-size: 30px;
+    text-decoration: none;
+    align-items: center;
+}
+.navlink{
+    display: flex;
+    list-style-type: none;
+    gap: 32px;
+}
+.navlink a {
+    color: whitesmoke;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 14px;
+}
+.navlink a,
+.navlink a:active {
+    color: aliceblue;
+}
+.nav-button{
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+.btn{
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 14px;
+    cursor: pointer;
+    border: 1px solid white;
+}
+.btn-primary{
+    background: whitesmoke;
+    color: black;
+}
+.btn-primary:hover {
+    background: black;
+    color: white;
+}
+.btn-ghost{
+    background: transparent;
+    color: wheat;
+    border-color: whitesmoke;
+}
+.btn-ghost:hover{
+    color: black;
+    background: white;
+}
